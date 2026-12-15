@@ -532,3 +532,94 @@ IOC, ThreatActor, Reference, Date
 188.5.97.169,m_panda,OSINT Feed,29-10-2026
 188.208.141.177,m_panda,OSINT Feed,29-10-2026
 194.5.97.169,m_panda,OSINT Feed,29-10-2026
+180.71.194.241,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+182.255.88.100,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+177.231.251.14,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+132.243.175.158,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+130.12.182.25,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+45.39.198.18,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+186.240.199.73,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+69.48.229.90,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+144.208.127.163,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+162.35.108.23,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+2.57.122.129,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+149.104.111.71,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+149.104.111.81,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+198.211.104.54,Nemesis,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,13-12-2026
+104.243.43.115,Nemesis,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,13-12-2026
+149.56.17.168,Nemesis,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,13-12-2026
+134.255.225.217,Nemesis,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,13-12-2026
+38.242.137.130,Nemesis,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,13-12-2026
+132.243.175.158,Nemesis,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,13-12-2026
+180.71.194.241,Nemesis,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,13-12-2026
+59.96.60.100,Nemesis,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,13-12-2026
+38.33.137.165,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+149.104.111.71,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+129.226.91.205,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+38.102.85.181,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+45.39.198.18,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+212.83.162.37,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+38.33.137.163,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+38.33.137.145,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+38.33.129.162,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+38.33.135.99,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+149.71.98.81,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+177.72.161.228,Nemesis,Campagne CNAIPIC AGID,11-12-2026
+38.107.226.234,Nemesis,Detections AI,15-12-2026
+38.114.120.119,Nemesis,Detections AI,15-12-2026
+38.143.66.60,Nemesis,Detections AI,15-12-2026
+38.75.137.171,Nemesis,Detections AI,15-12-2026
+38.91.106.108,Nemesis,Detections AI,15-12-2026
+38.91.106.5,Nemesis,Detections AI,15-12-2026
+38.91.107.112,Nemesis,Detections AI,15-12-2026
+38.99.82.151,Nemesis,Detections AI,15-12-2026
+23.166.88.28,Nemesis,Detections AI,15-12-2026
+23.166.88.129,Nemesis,Detections AI,15-12-2026
+23.166.88.228,Nemesis,Detections AI,15-12-2026
+23.154.136.177,Nemesis,Detections AI,15-12-2026
+67.220.7.79,Nemesis,Detections AI,15-12-2026
+67.220.72.79,Nemesis,Detections AI,15-12-2026
+67.220.73.34,Nemesis,Detections AI,15-12-2026
+67.220.85.202,Nemesis,Detections AI,15-12-2026
+68.168.29.21,Nemesis,Detections AI,15-12-2026
+68.168.29.23,Nemesis,Detections AI,15-12-2026
+68.164.5.119,Nemesis,Detections AI,15-12-2026
+169.197.142.15,Nemesis,Detections AI,15-12-2026
+203.55.81.2,Nemesis,Detections AI,15-12-2026
+149.104.111.71,Nemesis,Detections AI,15-12-2026
+179.43.175.22,WinWatchdog,WinWatchdog host di download e C2 su porta 443 (implant v8agent.exe) https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+38.33.137.165,Validate,Validate loader /Wmdrb su porta 30858 e C2 Cobalt Strike su porta 21053 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+144.31.6.10,Infostealer cluster,Infostealer PowerShell C2 su porta 7444 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+2.57.122.129,wx,wx host di HTA script miner e pool (porte 9099 8080 2052 2082 2086 2095 8880) https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+45.39.198.18,c05,c05 host dell'installer install.ps1 e del pool XMRig https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+198.200.58.21,c05,c05 host successivo dell'installer https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+38.242.137.130,netsrv,netsrv download di netsrv.exe su porta 7000 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+134.255.225.217,netsrv,netsrv download alternativo di netsrv.exe e tesst.json su porta 8082 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+180.71.194.241,netsrv,netsrv download di b.bat su porte 4999 e 5999 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+104.243.43.115,netsrv,netsrv connessioni di netsvc.exe su porta 443 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+172.245.80.44,nms,nms C2 dopo il loader PsRun su porta 443 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+132.243.175.158,Non attribuito,Long tail download dell'implant Nim FinalNimAgent.exe su porta 8008 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+129.226.91.205,Non attribuito,Long tail reverse shell rb.ps1 su porta 8081 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+38.76.210.37,Non attribuito,Long tail C2 del side-load WDSEnum su porta 4434 https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+129.226.91.205,Non attribuito,Reverse shell PowerShell osservata su un domain controller (porta 8081) https://huntress.com/blog/nemesiis-exploitation-iis-aspnet,12-12-2026
+45.39.198.18,Non attribuito,Host di origine dello script install.ps1 https://huntress.com/blog/nemesiis-exploitation-iis-aspnet,12-12-2026
+198.211.104.54,Non attribuito,Destinazione del beacon SendInfo del DLL ransomware (GET /favicon.ico) https://huntress.com/blog/nemesiis-exploitation-iis-aspnet,12-12-2026
+104.243.43.115,Non attribuito,Pool privato per cryptominer (porta 443) https://huntress.com/blog/nemesiis-exploitation-iis-aspnet,12-12-2026
+198.211.104.54,Non attribuito,Payload host e comunicazione del cifratore (anche exploit source) https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,11-12-2026
+149.104.111.71,Non attribuito,Host di payload (PowerShell scarica il file /x) https://threatdefence.com/article/nemesiis-cve-2026-142748-iis-aspnet-rce-patching-hunting,10-12-2026
+38.33.137.165,Non attribuito,Server Cobalt Strike (staging porta 30858 e beacon porta 21053) https://threatdefence.com/article/nemesiis-cve-2026-142748-iis-aspnet-rce-patching-hunting,10-12-2026
+149.104.111.71,Non attribuito,Cradle PowerShell in memoria (iex/irm su /x) https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
+180.71.194.241,Non attribuito,Download di b.bat (porte 5999 e 9999 path /s) salvato in C:\ProgramData\b.bat https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
+132.243.175.158,Non attribuito,Download di FinalNimAgent.exe (porta 8008) salvato ed eseguito come iis2.exe https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
+45.39.198.18,Non attribuito,Loader install.ps1 invocato con c05 e porta 443 https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
+2.57.122.129,Non attribuito,HTA inst787795.hta (porta 9099) eseguito con mshta.exe https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
+https://179.43.175.22.nip.io/dl/avkiller_2d.zip,WinWatchdog,Download di avkiller_2d.zip dall'host WinWatchdog https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+https://179.43.175.22.nip.io/dl/v8agent.exe,WinWatchdog,Download dell'implant v8agent.exe https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+https://179.43.175.22/dl/credscan6.ps1,WinWatchdog,Script di credential scanning scaricato dall'installer WinWatchdog https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+http://38.33.137.165:30858/Wmdrb,Validate,Validate loader Wmdrb https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+https://nemesis-relay.infraestrutura-dab.workers.dev/nc.ps1,Non attribuito,Shell netcat via Cloudflare quick tunnel https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+https://filebin.net/nemesiis2026/,Infostealer cluster,Delivery bin con 18 script PowerShell dell'infostealer (da p-01 a x-51) https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+http://132.243.175.158:8008/FinalNimAgent.exe,Non attribuito,Download dell'implant Nim FinalNimAgent.exe https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+http://198.211.104.54/data.js,Non attribuito,URL citato nelle richieste di exploit su host di payload https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,11-12-2026
+http://149.104.111.71/x,Non attribuito,URL di payload scaricato da PowerShell https://threatdefence.com/article/nemesiis-cve-2026-142748-iis-aspnet-rce-patching-hunting,10-12-2026
+http://2.57.122.129:9099/inst787795.hta,Non attribuito,HTA eseguito con mshta.exe https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
