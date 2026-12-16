@@ -613,13 +613,5 @@ IOC, ThreatActor, Reference, Date
 132.243.175.158,Non attribuito,Download di FinalNimAgent.exe (porta 8008) salvato ed eseguito come iis2.exe https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
 45.39.198.18,Non attribuito,Loader install.ps1 invocato con c05 e porta 443 https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
 2.57.122.129,Non attribuito,HTA inst787795.hta (porta 9099) eseguito con mshta.exe https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
-https://179.43.175.22.nip.io/dl/avkiller_2d.zip,WinWatchdog,Download di avkiller_2d.zip dall'host WinWatchdog https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
-https://179.43.175.22.nip.io/dl/v8agent.exe,WinWatchdog,Download dell'implant v8agent.exe https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
-https://179.43.175.22/dl/credscan6.ps1,WinWatchdog,Script di credential scanning scaricato dall'installer WinWatchdog https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
-http://38.33.137.165:30858/Wmdrb,Validate,Validate loader Wmdrb https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
-https://nemesis-relay.infraestrutura-dab.workers.dev/nc.ps1,Non attribuito,Shell netcat via Cloudflare quick tunnel https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
-https://filebin.net/nemesiis2026/,Infostealer cluster,Delivery bin con 18 script PowerShell dell'infostealer (da p-01 a x-51) https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
-http://132.243.175.158:8008/FinalNimAgent.exe,Non attribuito,Download dell'implant Nim FinalNimAgent.exe https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
-http://198.211.104.54/data.js,Non attribuito,URL citato nelle richieste di exploit su host di payload https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,11-12-2026
-http://149.104.111.71/x,Non attribuito,URL di payload scaricato da PowerShell https://threatdefence.com/article/nemesiis-cve-2026-142748-iis-aspnet-rce-patching-hunting,10-12-2026
-http://2.57.122.129:9099/inst787795.hta,Non attribuito,HTA eseguito con mshta.exe https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
+177.104.169.18,Nemesiis,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,16-12-2026
+103.169.206.73,Nemesiis,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,16-12-2026
