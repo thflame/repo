@@ -491,4 +491,14 @@ xmr-eu1.nanopool.org,Nemesiis elastic.co,https://www.elastic.co/security-labs/th
 filebin.net/nemesiis2026/*.ps1,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
 un.info.np/users/app_protected_files/*.aspx,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
 docushare.b-cdn.net/GetDocumentByName.php?path=abc.zip,Nemesiis elastic.co,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis,15-12-2026
+179.43.175.22.nip.io/dl/avkiller_2d.zip,WinWatchdog,Download di avkiller_2d.zip dall'host WinWatchdog https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+179.43.175.22.nip.io/dl/v8agent.exe,WinWatchdog,Download dell'implant v8agent.exe https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+179.43.175.22/dl/credscan6.ps1,WinWatchdog,Script di credential scanning scaricato dall'installer WinWatchdog https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+38.33.137.165:30858/Wmdrb,Validate,Validate loader Wmdrb https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+nemesis-relay.infraestrutura-dab.workers.dev/nc.ps1,Non attribuito,Shell netcat via Cloudflare quick tunnel https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+filebin.net/nemesiis2026/,Infostealer cluster,Delivery bin con 18 script PowerShell dell'infostealer (da p-01 a x-51) https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+132.243.175.158:8008/FinalNimAgent.exe,Non attribuito,Download dell'implant Nim FinalNimAgent.exe https://www.acronis.com/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/,10-12-2026
+198.211.104.54/data.js,Non attribuito,URL citato nelle richieste di exploit su host di payload https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,11-12-2026
+149.104.111.71/x,Non attribuito,URL di payload scaricato da PowerShell https://threatdefence.com/article/nemesiis-cve-2026-142748-iis-aspnet-rce-patching-hunting,10-12-2026
+2.57.122.129:9099/inst787795.hta,Non attribuito,HTA eseguito con mshta.exe https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
 
