@@ -74,8 +74,8 @@ c867c0c2b850e0ce24fc858802edb0dba854e35212d9d7a55e378b1ef0da6992,Unknown,XTI - R
 61c0810a23580cf492a6ba4f7654566108331e7a4134c968c2d6a05261b2d8a1,Anubis,mimikatz.exe -Mimikatz,17-12.2026
 7e75dd02846764da825fe9b79d36319dd71d78ee498471214e160780214e22f7,Anubis,lsas.exe -MeshAgent C2,17-12.2026
 37870b35bf7606391b43886ccd8445ce44a7b41bbdc3cb1f4896d2e629b6363a,Anubis,lsass.exe -MeshAgent C2,17-12.2026
-fc200686175559f4544a5de826905f09a68476d889690a3be40ac32356790cb8,Anubis,healthcontroller64.exe, svchelper.exe (Backdoor.Lindnor),17-12.2026
-5d2dd9caf2ae4a5083dbec16e688040456cdbc31eaeecbab78188e322ed0415b,Anubis,powerhost.exe, eventwatcher.exe (Backdoor.Lindnor),17-12.2026
+fc200686175559f4544a5de826905f09a68476d889690a3be40ac32356790cb8,Anubis,healthcontroller64.exe svchelper.exe (Backdoor.Lindnor),17-12.2026
+5d2dd9caf2ae4a5083dbec16e688040456cdbc31eaeecbab78188e322ed0415b,Anubis,powerhost.exe eventwatcher.exe (Backdoor.Lindnor),17-12.2026
 ad9575a9ef2dcc9d2fd2a24376c418549d4b3db5564c22b20081d33cf7629e43,Anubis,volumeproxy.exe (Backdoor.Lindnor),17-12.2026
 e69b882218fa2a19fd351741874bfcd10a6ae91076e6a8483795e0e357f8d026,Anubis,iservice.exe (Anubis ransomware),17-12.2026
 467d1395b61d4b886329571b564fb21db01639acd2799439646c85b9aeaec175,Anubis,anydesk.exe,17-12.2026
