@@ -615,3 +615,34 @@ IOC, ThreatActor, Reference, Date
 2.57.122.129,Non attribuito,HTA inst787795.hta (porta 9099) eseguito con mshta.exe https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis?linkId=1053834268,10-12-2026
 177.104.169.18,Nemesiis,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,16-12-2026
 103.169.206.73,Nemesiis,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,16-12-2026
+5.252.177.249,Anubis,OSINT Feed,17-12-2026
+5.252.178.55,Anubis,OSINT Feed,17-12-2026
+5.252.178.86,Anubis,OSINT Feed,17-12-2026
+27.254.33.56,Anubis,OSINT Feed,17-12-2026
+37.239.86.23,Anubis,OSINT Feed,17-12-2026
+38.134.148.20,Anubis,OSINT Feed,17-12-2026
+45.13.212.7,Anubis,OSINT Feed,17-12-2026
+45.76.79.92,Anubis,OSINT Feed,17-12-2026
+45.80.209.219,Anubis,OSINT Feed,17-12-2026
+45.87.154.175,Anubis,OSINT Feed,17-12-2026
+45.137.155.99,Anubis,OSINT Feed,17-12-2026
+45.227.254.25,Anubis,OSINT Feed,17-12-2026
+64.124.12.162,Anubis,OSINT Feed,17-12-2026
+66.135.2.118,Anubis,OSINT Feed,17-12-2026
+78.141.225.239,Anubis,OSINT Feed,17-12-2026
+83.143.112.178,Anubis,OSINT Feed,17-12-2026
+91.109.184.2,Anubis,OSINT Feed,17-12-2026
+91.109.190.7,Anubis,OSINT Feed,17-12-2026
+95.179.191.47,Anubis,OSINT Feed,17-12-2026
+111.35.78.2,Anubis,OSINT Feed,17-12-2026
+144.76.109.61,Anubis,OSINT Feed,17-12-2026
+144.202.14.75,Anubis,OSINT Feed,17-12-2026
+147.78.103.19,Anubis,OSINT Feed,17-12-2026
+149.28.66.79,Anubis,OSINT Feed,17-12-2026
+192.248.145.210,Anubis,OSINT Feed,17-12-2026
+194.165.16.28,Anubis,OSINT Feed,17-12-2026
+195.133.67.35,Anubis,OSINT Feed,17-12-2026
+198.41.192.7,Anubis,OSINT Feed,17-12-2026
+198.41.200.13,Anubis,OSINT Feed,17-12-2026
+212.224.107.203,Anubis,OSINT Feed,17-12-2026
+217.8.117.7,Anubis,OSINT Feed,17-12-2026
