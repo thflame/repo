@@ -68,3 +68,89 @@ b3d07e47793a40bf3d99133b7a58feffe5bf8d27ea42a8e45eba322bc02cf8fb,Unknown,RemcosR
 6897b649f29e54d8910459963bbf94ed5c7a4fe66a56bc5962540b226b8e48c4,TA488,HTML message body containing the exploit and OWAReaper payload - TA488 May Have Exploited Outlook Web Access 0-Day Flaw Before Microsoft’s Emergency Patch,30-07-2026
 c867c0c2b850e0ce24fc858802edb0dba854e35212d9d7a55e378b1ef0da6992,Unknown,XTI - RICHIESTA_DI_PREVENTIVO_MAS_MARINE_SRL_281000631.js,04-08-2026
 4d99b02c495821e34923228d8e0f76d86ae167466b252f42c5c808fabe05b2de,Unknown,XTI - RICHIESTA_DI_PREVENTIVO_MAS_MARINE_SRL_281000631.js,04-08-2026
+98a76aacbaa0401bac7738ff966d8e1b0fe2d8599a266b111fdc932ce385c8ed,Anubis,Ransom.Win64.NUBIAS.THDBIBE.go,17-12.2026
+91192cc647a6744b5426a7893401ead26a256baffd577acc983093c4f67654fa,Anubis,4s6d0z.exe -Anubis encryptor example,17-12.2026
+7efdca00d75724ec8773b35ae4b1154f840694d02f3a66058b5ae04157b367ef,Anubis,wa2cz8.exe -Anubis encryptor example,17-12.2026
+61c0810a23580cf492a6ba4f7654566108331e7a4134c968c2d6a05261b2d8a1,Anubis,mimikatz.exe -Mimikatz,17-12.2026
+7e75dd02846764da825fe9b79d36319dd71d78ee498471214e160780214e22f7,Anubis,lsas.exe -MeshAgent C2,17-12.2026
+37870b35bf7606391b43886ccd8445ce44a7b41bbdc3cb1f4896d2e629b6363a,Anubis,lsass.exe -MeshAgent C2,17-12.2026
+fc200686175559f4544a5de826905f09a68476d889690a3be40ac32356790cb8,Anubis,healthcontroller64.exe, svchelper.exe (Backdoor.Lindnor),17-12.2026
+5d2dd9caf2ae4a5083dbec16e688040456cdbc31eaeecbab78188e322ed0415b,Anubis,powerhost.exe, eventwatcher.exe (Backdoor.Lindnor),17-12.2026
+ad9575a9ef2dcc9d2fd2a24376c418549d4b3db5564c22b20081d33cf7629e43,Anubis,volumeproxy.exe (Backdoor.Lindnor),17-12.2026
+e69b882218fa2a19fd351741874bfcd10a6ae91076e6a8483795e0e357f8d026,Anubis,iservice.exe (Anubis ransomware),17-12.2026
+467d1395b61d4b886329571b564fb21db01639acd2799439646c85b9aeaec175,Anubis,anydesk.exe,17-12.2026
+47a864736764112d7897c76e56d51111ce75b3e46fdbac6933df8a5b29507d17,Anubis,safemode.exe,17-12.2026
+6543ee9f89d80b2bcf08e98fb8e9e73a4b144a93c7b2a3f28e35de8f7e7a8a80,Anubis,bdr.exe,17-12.2026
+83eff3e51b69968a4ddd503b0b1dccfa8829d638f2dc00cc69640a29aea814f1,Anubis,hwaudioch.exe,17-12.2026
+f8d4142a94269b4258f370ef2292d22a49cd6dee8266a7122f4531e9cc5d9a2f,Anubis,gibformin.exe,17-12.2026
+cd1e68583b8b984a9bb5b9f7067077c0e0d8f79da4455c326319e5e5fc6e9c5f,Anubis,test.exe,17-12.2026
+5a2082162852984ffe7e7c501faa6cf473129fcba29406ffb98d55198de4b3a5,Anubis,xs.scr,17-12.2026
+5fcd2c954764ac0888c8ba72fc1cf54db64e8f23f83aeb0786ae5b80438ba926,Anubis,gibfor.exe,17-12.2026
+aa779d811e00a30dfb56b994bdd63424cbf97617af737a218b6aff9f7c3a50f5,Anubis,gbbsym.exe,17-12.2026
+854c3e76beb200243ccf6af260e9a2089c2fc545f8f1b34d34c6fe86f2d056c3,Anubis,symgooq.exe,17-12.2026
+67dee1d52189460b88f8ce5ffa76a5c22f86ffd67f8e689118019fce0863c321,Anubis,g.exe,17-12.2026
+cde8dbeaf15250337a03e07a7e257b12b03e5e951885cc69a578545f44425bdd,Anubis,backup.exe,17-12.2026
+28357d9666a9be36b2ea9ac6007bb8bfbe7e2438e095c1ec40720c4001f47c62,Anubis,rustr.exe,17-12.2026
+588887e709459f1d1a8109b089cb3462c6f796d30b6297a1a0fdb3419a3ccbce,Anubis,huntreagent.exe -funzione incerta,17-12.2026
+962be6983f3ed4f1dc4ce117e135cc0a5ab8fc6b5f5aa0284eff8a9def66e338,Anubis,s1.exe -funzione incerta,17-12.2026
+5abe477517f51d81061d2e69a9adebdcda80d36667d0afabe103fda4802d33db,Anubis,havoc.sys,17-12.2026
+72d0b5615b996cbb01b1ca139e627079094f734da48a0435ffd8480a25d0a258,Anubis,monprocessex.sys,17-12.2026
+e727d0753d2cd0b2f6eeba4cea53aa10b3ff3ed2afeb78f545fcf6d840f85c3e,Anubis,xhunter1.sys,17-12.2026
+9058388d05d984ca691a23ee70fcdbd3266c5cdc68ebc5aed95c67f1c502bc75,Anubis,bdapiutil64.sys,17-12.2026
+2fdfdd13a0c548bb68c9d5aa8599a9265d4659da3e237fe7a42ac6ac06b9a06a,Anubis,fly.sys,17-12.2026
+0049440cb80dd214c6e2c645836d2aed1586c05e00ce2cbde29c60ca99493b8c,Anubis,Etichetta statica anubis_ransomware,17-12.2026
+96b9f84cc7bf11bdc3ce56c81cca550753790b3021aa70ec63b38d84b0b50f89,Anubis,OSINT FEED,17-12.2026
+e5255d5f476784fcef97f9c41b12665004c1b961e35ad445ed41e0d6dbbc4f8e,Anubis,OSINT FEED,17-12.2026
+03a160127cce3a96bfa602456046cc443816af7179d771e300fec80c5ab9f00f,Anubis,OSINT FEED,17-12.2026
+5203f2667ab71d154499906d24f27f94e3ebdca4bba7fe55fe490b336bad8919,Anubis,OSINT FEED,17-12.2026
+1c486702b74550c0abe3f5e353f52b1d4c737bfc253b4db3fcdd9caf6612c98a,Anubis,OSINT FEED,17-12.2026
+447433baf4fabb5b4271e16fc35c8b26b794759789b1abf37d3e3087046ad058,Anubis,OSINT FEED,17-12.2026
+a30ce9c01652a044920ee121c9b56231d35594ca31d1ada10f5c65c7cd69f6d2,Anubis,OSINT FEED,17-12.2026
+500c9ec95e931f6df9418b709379df4f83519a76fbbab4bb86db36a35a62cb42,Anubis,OSINT FEED,17-12.2026
+6d999b3e3b5a9e3826d483b3ae0c8ad3203bcfab0c3701f6e5399fd7201fe57d,Anubis,OSINT FEED,17-12.2026
+97193c63a3dd04816007ca71c9e29d560733453136c3ffe5764014dc9c586305,Anubis,OSINT FEED,17-12.2026
+88e9e2810590d3126a518630460e4179f2a4c8cb956abc6886c663b0749382f2,Anubis,OSINT FEED,17-12.2026
+45383c88da59fcf6a69a84536b0488f4b7a8910a3ff76bf47424e21973c17dca,Anubis,OSINT FEED,17-12.2026
+3b22cb5a35d0ea6fe967791ca4f7b3b0f2326cf757579dad3bd3ddaee0751697,Anubis,OSINT FEED,17-12.2026
+9039fb7b875ddbeb39cbde09a78f82102cd6d6270fa9e6a994e84005dba68b70,Anubis,OSINT FEED,17-12.2026
+52e0171d1e88c2e21a0309cb91e1261c8c7c1097d8066dcde486bc85316fd898,Anubis,OSINT FEED,17-12.2026
+0bfc2b5594e9563b60bdce2deb8d1bd3766a8a574bbc5dc604f4eaad5723fcf4,Anubis,OSINT FEED,17-12.2026
+ac402ab656a315e412c6ad8bcd41de3fee5058ef08befcc4fd0bddfb2e2ba6bd,Anubis,OSINT FEED,17-12.2026
+d764287198865dae880e7f2ffeca531d5d827f7828d495aa6f08da7c8ecad059,Anubis,OSINT FEED,17-12.2026
+036aa36f994c7ef36f79d38692079039afb20b2381fc71ff448b405a24df4ebb,Anubis,OSINT FEED,17-12.2026
+48fa4d2a7fa3aba03305ee0a6edd5d8e8e3fb2e978436f23419f83204a42e6e5,Anubis,OSINT FEED,17-12.2026
+46087c924131351976831d38a4f8a2beb722eac0b47026bb0961f01caf7a50f9,Anubis,OSINT FEED,17-12.2026
+d84f3eed419573ea0d790d2557b57eb59c064a0db605e17ef4b2a4c3f31a3aee,Anubis,OSINT FEED,17-12.2026
+7cba150646b812549c6f17c8bb622bee49fc115b04c67b87d30179c492a12f55,Anubis,OSINT FEED,17-12.2026
+40ea161cc38d2849964d2a3c047b4dcc161242f5e7ffab40667a7d02160a49df,Anubis,OSINT FEED,17-12.2026
+e69b882218fa2a19fd351741874bfcd10a6ae91076e6a8483795e0e357f8d026,Anubis,iservice.exe - cifratore Anubis (ottobre 2026),17-12.2026
+fc200686175559f4544a5de826905f09a68476d889690a3be40ac32356790cb8,Anubis,healthcontroller64.exe / svchelper.exe - Backdoor.Lindnor,17-12.2026
+5d2dd9caf2ae4a5083dbec16e688040456cdbc31eaeecbab78188e322ed0415b,Anubis,powerhost.exe / eventwatcher.exe - Backdoor.Lindnor,17-12.2026
+ad9575a9ef2dcc9d2fd2a24376c418549d4b3db5564c22b20081d33cf7629e43,Anubis,volumeproxy.exe - Backdoor.Lindnor,17-12.2026
+47a864736764112d7897c76e56d51111ce75b3e46fdbac6933df8a5b29507d17,Anubis,safemode.exe - abilita AnyDesk in Safe Mode,17-12.2026
+467d1395b61d4b886329571b564fb21db01639acd2799439646c85b9aeaec175,Anubis,anydesk.exe - tool legittimo abusato,17-12.2026
+6543ee9f89d80b2bcf08e98fb8e9e73a4b144a93c7b2a3f28e35de8f7e7a8a80,Anubis,bdr.exe - tool per disattivare la security (BYOVD),17-12.2026
+83eff3e51b69968a4ddd503b0b1dccfa8829d638f2dc00cc69640a29aea814f1,Anubis,hwaudioch.exe - tool per disattivare la security (BYOVD),17-12.2026
+f8d4142a94269b4258f370ef2292d22a49cd6dee8266a7122f4531e9cc5d9a2f,Anubis,gibformin.exe - tool per disattivare la security (BYOVD),17-12.2026
+cd1e68583b8b984a9bb5b9f7067077c0e0d8f79da4455c326319e5e5fc6e9c5f,Anubis,test.exe - tool per disattivare la security (BYOVD),17-12.2026
+5a2082162852984ffe7e7c501faa6cf473129fcba29406ffb98d55198de4b3a5,Anubis,xs.scr - tool per disattivare la security (BYOVD),17-12.2026
+5fcd2c954764ac0888c8ba72fc1cf54db64e8f23f83aeb0786ae5b80438ba926,Anubis,gibfor.exe - tool per disattivare la security (BYOVD),17-12.2026
+aa779d811e00a30dfb56b994bdd63424cbf97617af737a218b6aff9f7c3a50f5,Anubis,gbbsym.exe (finto Symantec) - tool per disattivare la security (BYOVD),17-12.2026
+854c3e76beb200243ccf6af260e9a2089c2fc545f8f1b34d34c6fe86f2d056c3,Anubis,symgooq.exe (finto Symantec) - tool per disattivare la security (BYOVD),17-12.2026
+67dee1d52189460b88f8ce5ffa76a5c22f86ffd67f8e689118019fce0863c321,Anubis,g.exe - tool per disattivare la security (BYOVD),17-12.2026
+cde8dbeaf15250337a03e07a7e257b12b03e5e951885cc69a578545f44425bdd,Anubis,backup.exe - tool per disattivare la security (BYOVD),17-12.2026
+28357d9666a9be36b2ea9ac6007bb8bfbe7e2438e095c1ec40720c4001f47c62,Anubis,rustr.exe - tool per disattivare la security (BYOVD),17-12.2026
+588887e709459f1d1a8109b089cb3462c6f796d30b6297a1a0fdb3419a3ccbce,Anubis,huntreagent.exe (non bloccato da Symantec) - tool per disattivare la security (BYOVD),17-12.2026
+962be6983f3ed4f1dc4ce117e135cc0a5ab8fc6b5f5aa0284eff8a9def66e338,Anubis,s1.exe (non bloccato da Symantec) - tool per disattivare la security (BYOVD),17-12.2026
+5abe477517f51d81061d2e69a9adebdcda80d36667d0afabe103fda4802d33db,Anubis,havoc.sys - driver vulnerabile (BYOVD),17-12.2026
+72d0b5615b996cbb01b1ca139e627079094f734da48a0435ffd8480a25d0a258,Anubis,monprocessex.sys - driver vulnerabile (BYOVD),17-12.2026
+e727d0753d2cd0b2f6eeba4cea53aa10b3ff3ed2afeb78f545fcf6d840f85c3e,Anubis,xhunter1.sys - driver vulnerabile (BYOVD),17-12.2026
+9058388d05d984ca691a23ee70fcdbd3266c5cdc68ebc5aed95c67f1c502bc75,Anubis,bdapiutil64.sys - driver vulnerabile (BYOVD),17-12.2026
+2fdfdd13a0c548bb68c9d5aa8599a9265d4659da3e237fe7a42ac6ac06b9a06a,Anubis,fly.sys - driver vulnerabile (BYOVD),17-12.2026
+98a76aacbaa0401bac7738ff966d8e1b0fe2d8599a266b111fdc932ce385c8ed,Anubis,cifratore Anubis (campione 2025),17-12.2026
+91192cc647a6744b5426a7893401ead26a256baffd577acc983093c4f67654fa,Anubis,4s6d0z.exe - Anubis encryptor example,17-12.2026
+7efdca00d75724ec8773b35ae4b1154f840694d02f3a66058b5ae04157b367ef,Anubis,wa2cz8.exe - Anubis encryptor example,17-12.2026
+61c0810a23580cf492a6ba4f7654566108331e7a4134c968c2d6a05261b2d8a1,Anubis,mimikatz.exe - Mimikatz,17-12.2026
+7e75dd02846764da825fe9b79d36319dd71d78ee498471214e160780214e22f7,Anubis,lsas.exe - MeshAgent C2,17-12.2026
+37870b35bf7606391b43886ccd8445ce44a7b41bbdc3cb1f4896d2e629b6363a,Anubis,lsass.exe - MeshAgent C2,17-12.2026
+98a76aacbaa0401bac7738ff966d8e1b0fe2d8599a266b111fdc932ce385c8ed,Anubis,Ransom.Win64.NUBIAS.THDBIBE.go,17-12.2026
